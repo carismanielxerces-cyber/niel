@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Niel Carisma | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="nav">
+  <h2 class="logo">Niel Carisma</h2>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+
+<header class="hero">
+  <img src="pic.jpg" class="profile-pic" alt="Niel Carisma">
+  <h1>Hello, I'm Niel</h1>
+  <p>Computer Science Student</p>
+  <button onclick="scrollToProjects()">View Projects</button>
+</header>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    P-2 New Maug Prosperidad, Agusan del Sur. Hello, I am Niel Carisma. I am a good person and currently studying Computer Science with a strong interest in technology and innovation.
+    I enjoy learning about programming, software development, and digital systems. I am motivated to expand my knowledge, improve my technical abilities, and build useful applications.
+  </p>
+</section>
+
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="cards">
+    <div class="card" onclick="openModal('modal1')">Art Appreciation</div>
+    <div class="card" onclick="openModal('modal2')">Multimedia</div>
+    <div class="card" onclick="openModal('modal3')">Embedded</div>
+    <div class="card" onclick="openModal('modal4')">Information Management</div>
+    <div class="card" onclick="openModal('modal5')">Entrepreneurial Mind</div>
+  </div>
+</section>
+
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Email: carismanielxerces@gmail.com</p>
+  <p>Phone: 091551072662</p>
+</section>
+
+
+<div id="modal1" class="modal">
+  <span class="close" onclick="closeModal('modal1')">&times;</span>
+  <div class="modal-content">
+    <img src="art.jpg" alt="Art Project">
+    <p>Final Project for Art Appreciation.</p>
+  </div>
+</div>
+
+<div id="modal2" class="modal">
+  <span class="close" onclick="closeModal('modal2')">&times;</span>
+  <div class="modal-content">
+    <img src="multimedia1.jpg" alt="Multimedia1">
+    <img src="multimedia2.jpg" alt="Multimedia2">
+    <p>Editing pictures in our Multimedia activities.</p>
+  </div>
+</div>
+
+<div id="modal3" class="modal">
+  <span class="close" onclick="closeModal('modal3')">&times;</span>
+  <div class="modal-content">
+    <img src="embedded.jpg" alt="Embedded Project">
+    <p>Embedded system project using Arduino.</p>
+  </div>
+</div>
+
+<div id="modal4" class="modal">
+  <span class="close" onclick="closeModal('modal4')">&times;</span>
+  <div class="modal-content">
+    <img src="im.jpg" alt="Information Management">
+    <p>Information Management laboratory activities</p>
+  </div>
+</div>
+
+<div id="modal5" class="modal">
+  <span class="close" onclick="closeModal('modal5')">&times;</span>
+  <div class="modal-content">
+    <video controls width="700">
+      <source src="vid5.mp4" type="video/mp4">
+     
+    </video>
+    <p>Entrepreneurial Mind project presentation video.</p>
+  </div>
+</div>
+
+
+<footer>
+  © 2026 Niel Carisma
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
